@@ -3,7 +3,7 @@
  "package": "pyzaplineplus",
  "version": "1.0.0",
  "title": "مكتبة pyzaplineplus للغة APL",
- "description": "مكتبة pyzaplineplus للغة APL. كلمات عربية للغة APL تلف حزمة pyzaplineplus.",
+ "description": "إزالة ضوضاء الشبكة من إشارات الدماغ بأسماء عربية: الكشف والتنقية.",
  "entry": "pyzaplineplus_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

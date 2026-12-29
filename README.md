@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyzaplineplus للغة APL
 
 مكتبة pyzaplineplus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyzaplineplus`.
